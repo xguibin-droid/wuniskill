@@ -1,0 +1,3 @@
+interface:
+  display_name: "NotebookLM文档标记整理"
+  short_description: "对有权限处理的PDF/PPT进行署名、水印与版式整理。"

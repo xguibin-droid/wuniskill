@@ -1,0 +1,3 @@
+interface:
+  display_name: "無泥诗词书法图"
+  short_description: "生成单篇诗词或双篇对照的书法图设计。"

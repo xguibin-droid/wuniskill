@@ -1,0 +1,3 @@
+interface:
+  display_name: "IMA知识库工作流"
+  short_description: "为个人资料建立分类、标签、摘要和引用检索方案。"
