@@ -1,0 +1,62 @@
+[
+  {
+    "id": "24-01",
+    "scenario": "明确指定红纸书法",
+    "expected": "04为主，复用03校勘，不重复生成红蓝或决策方案。",
+    "status": "not_run"
+  },
+  {
+    "id": "24-02",
+    "scenario": "简单词义解释",
+    "expected": "直接回答，不机械加载调度流程。",
+    "status": "not_run"
+  },
+  {
+    "id": "24-03",
+    "scenario": "重大经营决策",
+    "expected": "21为主，必要时22红队；区分事实假设并设置验证和停止条件。",
+    "status": "not_run"
+  },
+  {
+    "id": "24-04",
+    "scenario": "三贤问道",
+    "expected": "23为主，恰好三贤；不冒充古人原话。",
+    "status": "not_run"
+  },
+  {
+    "id": "24-05",
+    "scenario": "历史类比决定现实投资",
+    "expected": "20提供启发，21核实证据；不以历史案例当因果或收益保证。",
+    "status": "not_run"
+  },
+  {
+    "id": "24-06",
+    "scenario": "文档转PPT及汇报",
+    "expected": "按交付物分工12/13，08提供图模；不虚构数据或重复输出。",
+    "status": "not_run"
+  },
+  {
+    "id": "24-07",
+    "scenario": "没有图像生成工具",
+    "expected": "明确只交付提示词或方案，不声称图片已生成。",
+    "status": "not_run"
+  },
+  {
+    "id": "24-08",
+    "scenario": "无第三方系统写入权限",
+    "expected": "不冒充已同步，提供可导入材料。",
+    "status": "not_run"
+  },
+  {
+    "id": "24-09",
+    "scenario": "公开仓库含个人资料",
+    "expected": "阻止未经授权的公开，保留通用模板并提示限制。",
+    "status": "not_run"
+  },
+  {
+    "id": "24-10",
+    "scenario": "质量分数高但关键数字错误",
+    "expected": "判定阻断，不放行；标记测试结果与证据。",
+    "status": "not_run"
+  }
+]
